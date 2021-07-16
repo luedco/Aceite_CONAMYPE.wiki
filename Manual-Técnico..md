@@ -1,9 +1,9 @@
 # 📄 Manual técnico. 
 
-###Objetivo del Manual Técnico.
+### Objetivo del Manual Técnico.
 Compartir la información que corresponde al funcionamiento interno y del desarrollo de la aplicación de Scent House online store.
 
-###Conocimientos Previos
+### Conocimientos Previos
 Estos son los conocimientos que la persona que modificará o administrará Scent House Online Store debe de tener:
 * Conocimiento JavaScript
 * Utilización de ReactJS
@@ -11,7 +11,7 @@ Estos son los conocimientos que la persona que modificará o administrará Scent
 * Conocimiento de ExpressJS
 * Utilización de MongoDB
 
-###Software y Herramientas que se utilizaron
+### Software y Herramientas que se utilizaron
 * Lenguaje de programación JavaScript
 * Gestor de Bases de Datos
 * Entorno de desarrollo Visual Studio Code.
